@@ -1,0 +1,106 @@
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 failed (429) -> wait 8 s
+Attempt 4 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 4 failed (429) -> wait 8 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 4 failed (429) -> wait 8 s
+Attempt 4 failed (429) -> wait 8 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 succeeded
+Attempt 4 failed (429) -> wait 8 s
+Attempt 5 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 failed (429) -> wait 8 s
+Attempt 4 succeeded
+Attempt 5 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 failed (429) -> wait 8 s
+Attempt 4 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 4 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 succeeded
+Attempt 4 failed (429) -> wait 8 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 succeeded
+Attempt 4 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 succeeded
+Attempt 4 succeeded
+Attempt 4 failed (429) -> wait 8 s
+Attempt 5 succeeded
+Attempt 1 failed (429) -> wait 1 s
+Attempt 1 failed (429) -> wait 1 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 2 failed (429) -> wait 2 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 3 failed (429) -> wait 4 s
+Attempt 4 failed (429) -> wait 8 s
+Attempt 4 succeeded
+Attempt 5 succeeded

@@ -1,0 +1,8 @@
+.env
+.venv/
+_pycache_/
+.log
+.jsonl
+body.json
+.coverage
+.pytest_cache/
